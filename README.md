@@ -59,8 +59,3 @@ Each script prints both the predicate coverage table and the predicate distribut
 
 This repository does not include the underlying MIMIC-IV patient data, in accordance with PhysioNet's data use agreement. Access to MIMIC-IV requires completing PhysioNet's credentialing process: https://physionet.org/content/mimiciv/
 
-## Citation
-
-If referencing this work, please cite the thesis:
-
-> Maroo, A. (2026). *Towards Living Medical Guidelines: An Inductive Logic Programming Approach.* MSc Thesis, Vrije Universiteit Amsterdam.
